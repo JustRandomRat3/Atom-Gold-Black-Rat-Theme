@@ -1,0 +1,12 @@
+{
+  "name": "rat-gold-black-theme",
+  "theme": "ui",
+  "version": "1.0.0",
+  "description": "Rat branding with gold and black UI theme",
+  "repository": "https://github.com/rat/rat-gold-black-theme",
+  "license": "MIT",
+  "engines": {
+    "atom": ">=1.0.0 <2.0.0"
+  }
+}
+
